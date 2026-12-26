@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.env*
+*.wav
+*.mp3
+*.flac
+*.mp4
+*.zip
+*.jpg
+*.png
+*.ttf
+*.key
+*.pem
+work/SFX/
+work/Window-v4/
